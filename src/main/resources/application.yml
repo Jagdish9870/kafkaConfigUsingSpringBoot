@@ -1,0 +1,11 @@
+spring:
+  kafka :
+    bootstrap-servers: localhost :9092
+    consumer :
+      group-id: my-group
+      auto-offset-reset: earliest
+      key-deserializer : org.apache.kafka. common. serialization. StringDeseria1izer
+      value-deserializer: org.apache.kafka. common. serialization. StringDeseria1izer
+    producer:
+      key-serializer: org.apache.kafka. common. serialization. Stringserializer
+      value-serializer: org.apache.kafka. common. serialization. StringSeriaIizer
